@@ -34,7 +34,7 @@ public class DeveloperTest {
     public void getGithubId_returns_correct_githubId() {
         // TODO: Replace Chris G. with your name as shown on
         // <https://bit.ly/cs156-f25-teams>
-        assertEquals("abhirama02", Developer.getGithubId());
+        assertEquals("AbhiramA02", Developer.getGithubId());
     }
 
     @Test
